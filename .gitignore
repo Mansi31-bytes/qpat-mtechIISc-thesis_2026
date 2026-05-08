@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+msot_env/
+.venv/
+venv/
+env/
+ENV/
+
+# Data files (too large for Git)
+*.bin
+*.img
+*.msot
+*.tiff
+*.tif
+*.npz
+
+# Trained model weights (too large)
+path_c_weights*/
+*.pt
+*.pth
+
+# Reconstruction outputs
+*.h5
+*.hdf5
+
+# Predictions
+predictions_*.npz
+
+# Excel/temp files
+~$*
+*.xlsx~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Paper repo (cloned upstream repo - has its own git history)
+paper_repo/
+
+# Scan folders (raw data, too large)
+Scan_*/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log

@@ -1,0 +1,21 @@
+phantom_id,scan_folder ,bg_material,inc_material,inc_depth,Train/test
+1,Scan_1,BG,INC_1,full ,Train
+2,Scan_2,BG,INC_1,half,Train
+3,Scan_3,BG,INC_2,full ,Train
+4,Scan_4,BG,INC_2,half,Train
+5,Scan_5,BG,INC_3,full ,Train
+6,Scan_6,BG,INC_3,half,Train
+7,Scan_7,BG,INC_4,full ,Train
+8,Scan_8,BG,INC_4,half,Train
+9,Scan_9,BG,INC_5,full ,Train
+10,Scan_10,BG,INC_5,half,Train
+11,Scan_11,BG,INC_6,full ,Train
+12,Scan_12,BG,INC_7,full ,Train
+13,Scan_13,BG,INC_8,full ,Train
+14,Scan_14,BG,INC_9,full ,Train
+15,Scan_15,BG,INC_10,full ,Train
+16,Scan_16,BG,INC_11,full ,Train
+17,Scan_17,BG,INC_12,full ,Train
+18,Scan_18,BG,INC_13,full ,Train
+19,Scan_19,BG,INC_14,full ,Train
+20,Scan_20,BG,BG,full ,Train
