@@ -1,4 +1,4 @@
-# Deep-Learning Quantitative Photoacoustic Tomography (QPAT) on Custom Phantoms
+# Deep-Learning Quantitative Photoacoustic Tomography (QPAT) on Tissue mimicking  Phantoms
 
 This repository contains the codebase, phantom optical-property database, and figures for the M.Tech thesis:
 
